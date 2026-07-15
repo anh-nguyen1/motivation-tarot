@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>P & R Daily Tarot and Magic</title>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Quicksand:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-container">
+        <header>
+            <h1 class="brand">P & R Magic</h1>
+            <p class="tagline">Draw your daily Chibi Tarot card and motivation</p>
+        </header>
+
+        <div class="tarot-card hidden" id="tarot-card">
+            <div class="card-inner">
+                <div class="card-front">
+                    <img id="chibi-image" src="" alt="Chibi Tarot">
+                    <h3 id="card-name">Calculating</h3>
+                </div>
+            </div>
+        </div>
+
+        <div class="message-box hidden" id="message-box">
+            <div class="quote-section">
+                <span class="section-title">Today Oracle says</span>
+                <p id="motivation-quote">Loading</p>
+            </div>
+            
+            <div class="challenge-section">
+                <span class="section-title">Daily Quest for You</span>
+                <p id="daily-challenge">Loading</p>
+            </div>
+        </div>
+
+        <button id="draw-btn">Draw Your Card</button>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
